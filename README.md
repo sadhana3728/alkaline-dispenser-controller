@@ -17,7 +17,6 @@ HARDWARE MAPPING:
 
 <img width="524" height="295" alt="Screenshot 2026-12-25 141150" src="https://github.com/user-attachments/assets/732132ca-18fd-4bd0-b4bf-d5318c2ff1cb" />
 
-
 REQUIRED LIBRARY:
 
 Install these libraries in the Arduino IDE via **Sketch → Include Library → Manage Libraries**:
@@ -25,3 +24,16 @@ Install these libraries in the Arduino IDE via **Sketch → Include Library → 
 - `Adafruit GFX Library`
 - `Wire` (built-in)
 - `math.h` (built-in)
+
+  
+CIRCUIT CONNECTIONS:
+
+<img width="1884" height="2888" alt="WhatsApp Image 2026-12-25 at 11 47 34 PM" src="https://github.com/user-attachments/assets/80892a7d-3537-4487-8be0-5b504a8465ce" />
+
+
+<img width="1884" height="3082" alt="NEW" src="https://github.com/user-attachments/assets/99756397-6c9c-42a5-8a80-f5c041519caf" />
+
+
+VIDEO DEMO:
+
+https://drive.google.com/file/d/1KhuvQMfV8QSDEUKvggkDKNy4YdaHwIEC/view?usp=drivesdk
