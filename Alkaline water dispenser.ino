@@ -1,6 +1,7 @@
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
+#include <math.h>
 
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
@@ -30,18 +31,44 @@ const unsigned long debounceDelay = 50;
 bool flushing = false;
 int selectedPH = -1;
 
+void drawWaterDrop(int cx, int topY) {
+  display.fillTriangle(cx, topY, cx - 10, topY + 18, cx + 10, topY + 18, SSD1306_WHITE);
+  display.fillCircle(cx, topY + 20, 10, SSD1306_WHITE);
+  display.drawPixel(cx + 5, topY + 19, SSD1306_BLACK);
+  display.drawPixel(cx + 6, topY + 21, SSD1306_BLACK);
+  display.drawPixel(cx + 5, topY + 23, SSD1306_BLACK);
+  display.drawPixel(cx + 4, topY + 24, SSD1306_BLACK);
+  display.drawPixel(cx + 2, topY + 25, SSD1306_BLACK);
+}
+
+void drawWaves(float phase) {
+  for (int x = 0; x < SCREEN_WIDTH; x++) {
+    int y1 = 50 + (int)(4.0 * sin((x * 0.14) + phase));
+    display.drawPixel(x, y1, SSD1306_WHITE);
+    display.drawPixel(x, y1 + 1, SSD1306_WHITE);
+
+    if ((x / 6) % 2 == 0) {
+      int y2 = 58 + (int)(2.5 * sin((x * 0.14) + phase + 1.2));
+      display.drawPixel(x, y2, SSD1306_WHITE);
+    }
+  }
+}
+
 void showWelcome() {
   display.clearDisplay();
   display.setTextColor(SSD1306_WHITE);
 
   display.setTextSize(1);
-  display.setCursor(15, 10);
-  display.println("ALKALINE DISPENSER");
+  display.setCursor(40, 8);
+  display.println("ALKALINE");
 
-  display.setTextSize(2);
-  display.setCursor(25, 30);
-  display.println("READY");
+  display.setCursor(40, 20);
+  display.println("DISPENSE");
 
+  display.setCursor(34, 32);
+  display.println("CONTROLLER");
+
+  drawWaves(0.0);
   display.display();
 }
 
@@ -53,49 +80,43 @@ void beepOnce() {
 
 void showPHAnimation(const char* ph) {
 
-  for (int i = 0; i <= 4; i++) {
+  for (int frame = 0; frame < 6; frame++) {
 
     display.clearDisplay();
     display.setTextColor(SSD1306_WHITE);
 
-    display.setTextSize(1);
-    display.setCursor(15, 5);
-    display.println("ALKALINE WATER");
+    drawWaterDrop(22, 8);
 
     display.setTextSize(2);
-    display.setCursor(10, 23);
-    display.print("pH: ");
-    display.println(ph);
+    display.setCursor(42, 16);
+    display.print("pH ");
+    display.print(ph);
 
-    display.drawRect(10, 52, 108, 7, SSD1306_WHITE);
-    display.fillRect(12, 54, i * 25, 3, SSD1306_WHITE);
+    drawWaves(frame * 0.7);
 
     display.display();
-
-    delay(120);
+    delay(110);
   }
 }
 
 void showFlushAnimation() {
 
-  for (int i = 0; i <= 100; i += 10) {
+  for (int frame = 0; frame < 10; frame++) {
 
     display.clearDisplay();
     display.setTextColor(SSD1306_WHITE);
 
     display.setTextSize(2);
-    display.setCursor(12, 10);
+    display.setCursor(16, 10);
     display.println("FLUSHING");
 
     display.setTextSize(1);
-    display.setCursor(25, 36);
+    display.setCursor(25, 32);
     display.println("Outlet Active");
 
-    display.drawRect(10, 52, 108, 8, SSD1306_WHITE);
-    display.fillRect(12, 54, i, 4, SSD1306_WHITE);
+    drawWaves(frame * 0.9);
 
     display.display();
-
     delay(100);
   }
 }
