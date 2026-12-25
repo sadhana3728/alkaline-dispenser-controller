@@ -28,10 +28,13 @@ Install these libraries in the Arduino IDE via **Sketch → Include Library → 
   
 CIRCUIT CONNECTIONS:
 
-<img width="1884" height="2888" alt="WhatsApp Image 2026-12-25 at 11 47 34 PM" src="https://github.com/user-attachments/assets/80892a7d-3537-4487-8be0-5b504a8465ce" />
+<p align="center">
+  <img width="400" alt="Circuit Connections" src="https://github.com/user-attachments/assets/80892a7d-3537-4487-8be0-5b504a8465ce" />
+</p>
 
-
-<img width="1884" height="3082" alt="NEW" src="https://github.com/user-attachments/assets/99756397-6c9c-42a5-8a80-f5c041519caf" />
+<p align="center">
+  <img width="400" alt="Circuit Connections" src="https://github.com/user-attachments/assets/99756397-6c9c-42a5-8a80-f5c041519caf" />
+</p>
 
 
 VIDEO DEMO:
