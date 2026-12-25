@@ -1,9 +1,11 @@
-**PROJECT OVERVIEW**
+PROJECT OVERVIEW:
+
 The **Alkaline Dispenser Controller** is an Arduino Uno-based embedded prototype that simulates the control panel of a smart alkaline water dispenser. It lets users choose from five pH levels (5.5, 7.5, 8.5, 9.5, and 10.5) or trigger a Stop/Flush cycle using debounced push buttons, providing immediate feedback through an I2C SSD1306 OLED display (with animated water droplet and wave visuals), a buzzer, and Pump/Outlet status LEDs.
 .
 .
 .
-**FEATURES**
+
+FEATURES:
 > Startup Screen: Displays `ALKALINE DISPENSE CONTROLLER` with animated water waves on boot; both LEDs remain OFF.
 > 5 pH Level Selections: Dedicated push buttons for **pH 5.5, 7.5, 8.5, 9.5, and 10.5.
 > Animated OLED UI: Custom water droplet icon and rippling wave animation drawn dynamically using `Adafruit_GFX` and `math.h`.
@@ -13,6 +15,7 @@ The **Alkaline Dispenser Controller** is an Arduino Uno-based embedded prototype
 .
 .
 .
+
 **HARDWARE MAPPING**
 <img width="524" height="295" alt="Screenshot 2026-12-25 141150" src="https://github.com/user-attachments/assets/732132ca-18fd-4bd0-b4bf-d5318c2ff1cb" />
 .
