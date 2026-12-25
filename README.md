@@ -37,7 +37,7 @@ CIRCUIT CONNECTIONS:
 </p>
 
 <p align="center">
-  <img width="477" height="272" alt="image" src="https://github.com/user-attachments/assets/350f4151-390c-4392-8966-379cec799e29" />
+  <img width="448" height="296" alt="image" src="https://github.com/user-attachments/assets/500fd12f-775c-4e93-be8f-e6f2d6f0a088" />
 </p>
 
 
