@@ -36,6 +36,8 @@ CIRCUIT CONNECTIONS:
   <img width="400" alt="Circuit Connections" src="https://github.com/user-attachments/assets/99756397-6c9c-42a5-8a80-f5c041519caf" />
 </p>
 
+<img width="477" height="272" alt="image" src="https://github.com/user-attachments/assets/350f4151-390c-4392-8966-379cec799e29" />
+
 
 VIDEO DEMO:
 
