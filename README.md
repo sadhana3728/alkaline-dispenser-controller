@@ -18,6 +18,7 @@ The **Alkaline Dispenser Controller** is an Arduino Uno-based embedded prototype
 .
 .
 .
+
 **REQUIRED LIBRARY**
 Install these libraries in the Arduino IDE via **Sketch → Include Library → Manage Libraries**:
 - `Adafruit SSD1306`
