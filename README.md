@@ -16,7 +16,8 @@ FEATURES:
 .
 .
 
-**HARDWARE MAPPING**
+HARDWARE MAPPING:
+
 <img width="524" height="295" alt="Screenshot 2026-12-25 141150" src="https://github.com/user-attachments/assets/732132ca-18fd-4bd0-b4bf-d5318c2ff1cb" />
 .
 .
